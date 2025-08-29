@@ -1,6 +1,6 @@
 import numpy as np  # v 1.19.2
 import matplotlib.pyplot as plt  # v 3.3.2
-from lines import draw_lines
+from lines.lines import draw_lines
 
 # Enter x and y coordinates of points and colors
 xs = [0, 2, -3, -1.5]

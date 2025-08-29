@@ -1,5 +1,5 @@
 from random import randint
-from random import 
+# from random import 
 
 import matplotlib.pyplot as plt
 import matplotlib
